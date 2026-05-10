@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f3f4f6;
+}
+
+/* FACTURE CONTAINER */
+.facture {
+    width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* TITRE */
+h1 {
+    color: #0f172a;
+}
+
+/* BOXES */
+.box {
+    text-align: left;
+    margin: 20px 0;
+    padding: 15px;
+    background: #f9fafb;
+    border-radius: 10px;
+}
+
+/* TOTAL */
+.total {
+    margin-top: 20px;
+    padding: 20px;
+    background: #0f172a;
+    color: white;
+    border-radius: 10px;
+}
+
+.total h1 {
+    margin: 0;
+    color: #f59e0b;
+}

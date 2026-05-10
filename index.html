@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <h1>SkyView Hotel</h1>
+
+        <nav>
+            <a href="#">Accueil</a>
+            <a href="#rooms">Chambres</a>
+            <a href="rooms.html" >
+        Voir les chambres
+    </a>
+            <a href="#booking">Réservation</a>
+            <a href="#contact">Contact</a>
+            <a href="admin.html">Admin</a>
+            <a href="facture.html">Facture</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <h2>Bienvenue dans notre hôtel</h2>
+
+        <p>
+            Confort, luxe et tranquillité
+        </p>
+
+        <a href="#booking" class="btn">
+            Réserver maintenant
+        </a>
+
+    </section>
+
+  <!-- ABOUT HOTEL -->
+<section class="about-hotel">
+
+    <div class="about-text">
+
+        <span class="mini-title">
+            LUXURY HOTEL EXPERIENCE
+        </span>
+
+        <h2>
+            Profitez d’un séjour exceptionnel
+            dans notre hôtel de luxe
+        </h2>
+
+        <p>
+            SkyView Hotel vous offre une expérience
+            unique alliant confort, élégance et tranquillité.
+            Nos chambres modernes, notre service premium
+            et notre ambiance raffinée garantissent
+            un séjour inoubliable.
+        </p>
+
+        <div class="features">
+
+            <div class="feature">
+                <i class="fa-solid fa-wifi"></i>
+                <span>Wifi Gratuit</span>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-water-ladder"></i>
+                <span>Piscine Luxe</span>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-mug-hot"></i>
+                <span>Petit-déjeuner</span>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-car"></i>
+                <span>Parking Gratuit</span>
+            </div>
+
+        </div>
+
+        <a href="rooms.html" class="discover-btn">
+            Découvrir les chambres
+        </a>
+
+    </div>
+
+    <!-- IMAGE -->
+    <div class="about-image">
+
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+             alt="hotel">
+
+    </div>
+
+</section>
+   
+
+
+
+    <!-- LOCALISATION -->
+<section class="location">
+
+    <div class="location-text">
+
+        <span>LOCALISATION</span>
+
+        <h2>
+            Situé au cœur de Marrakech
+        </h2>
+
+        <p>
+            SkyView Hotel est idéalement situé
+            à proximité des lieux touristiques,
+            restaurants et centres commerciaux.
+            Profitez d’un séjour luxueux dans
+            la magnifique ville rouge du Maroc.
+        </p>
+
+        <div class="location-info">
+
+            <div class="info-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h4>Adresse</h4>
+                    <p>Marrakech, Maroc</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h4>Téléphone</h4>
+                    <p>+212 600 000 000</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h4>Email</h4>
+                    <p>skyviewhotel@gmail.com</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- IMAGE -->
+    <div class="location-image">
+
+        <img src="https://images.unsplash.com/photo-1597212618440-806262de4f6b"
+             alt="Marrakech">
+
+    </div>
+
+    <!-- GOOGLE MAP -->
+<section class="map-section">
+
+    <h2>Notre Emplacement</h2>
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13584.344410221563!2d-8.008889!3d31.629472!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdafef5e8c1e8d5f%3A0x408f0d6b7c6e4b0!2sMarrakech!5e0!3m2!1sfr!2sma!4v1710000000000!5m2!1sfr!2sma"
+
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+
+    </iframe>
+
+</section>
+
+
+</section>
+
+   <!-- CONTACT -->
+    <section id="contact" class="section dark">
+
+        <h2>Contact</h2>
+
+        <p>Email: hotel@gmail.com</p>
+
+        <p>Tel: +212 600 000 000</p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 SkyView Hotel - Tous droits réservés
+        </p>
+
+    </footer>
+
+    <!-- POPUP 1 -->
+    <div id="popup1" class="popup">
+
+        <div class="popup-content">
+
+            <h2>Chambre Simple</h2>
+
+            <p>
+                ✔ Lit confortable <br>
+                ✔ WiFi Gratuit <br>
+                ✔ Télévision <br>
+                ✔ Climatisation
+            </p>
+
+            <a href="#" class="close">
+                Fermer
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- POPUP 2 -->
+    <div id="popup2" class="popup">
+
+        <div class="popup-content">
+
+            <h2>Chambre Double</h2>
+
+            <p>
+                ✔ 2 lits modernes <br>
+                ✔ Salle de bain privée <br>
+                ✔ WiFi Gratuit <br>
+                ✔ Vue magnifique
+            </p>
+
+            <a href="#" class="close">
+                Fermer
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- POPUP 3 -->
+    <div id="popup3" class="popup">
+
+        <div class="popup-content">
+
+            <h2>Suite Luxe</h2>
+
+            <p>
+                ✔ Lit King Size <br>
+                ✔ Smart TV <br>
+                ✔ Jacuzzi <br>
+                ✔ Vue sur piscine
+            </p>
+
+            <a href="#" class="close">
+                Fermer
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+
+<style>
+    body{
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+/* NAVBAR */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #0f172a;
+    color: white;
+
+    padding: 15px 30px;
+}
+
+.navbar a{
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero{
+    height: 60vh;
+
+    background:
+    url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb')
+    center/cover;
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    background: #f59e0b;
+
+    padding: 10px 20px;
+
+    color: black;
+    text-decoration: none;
+
+    margin-top: 10px;
+
+    border-radius: 5px;
+}
+
+/* SECTION */
+.section{
+    padding: 50px;
+    text-align: center;
+}
+
+/* CARDS */
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    background: white;
+    width: 250px;
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    padding-bottom: 20px;
+}
+
+.card img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+/* DESCRIPTION BUTTON */
+.btn-desc{
+    display: inline-block;
+
+    margin-top: 10px;
+    padding: 10px 18px;
+
+    background: #0071c2;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn-desc:hover{
+    background: #005999;
+}
+
+/* FORM */
+form{
+    display: flex;
+    flex-direction: column;
+
+    width: 300px;
+    margin: auto;
+
+    gap: 10px;
+}
+
+input,
+select,
+button{
+    padding: 10px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    background: #0f172a;
+    color: white;
+    cursor: pointer;
+}
+
+/* CONTACT */
+.dark{
+    background: #0f172a;
+    color: white;
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    padding: 20px;
+
+    background: #111827;
+    color: white;
+}
+
+/* POPUP */
+.popup{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.6);
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+}
+
+/* SHOW POPUP */
+.popup:target{
+    display: flex;
+}
+
+/* POPUP CONTENT */
+.popup-content{
+    width: 400px;
+
+    background: white;
+
+    padding: 30px;
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+.popup-content h2{
+    margin-bottom: 20px;
+    color: #003580;
+}
+
+.popup-content p{
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+
+/* CLOSE BUTTON */
+.close{
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    background: crimson;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* ABOUT HOTEL */
+.about-hotel{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+
+    padding:80px;
+    background:white;
+}
+
+/* TEXT */
+.about-text{
+    width:50%;
+}
+
+.mini-title{
+    color:#0071c2;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.about-text h2{
+    font-size:50px;
+    margin:20px 0;
+    color:#0f172a;
+    line-height:1.2;
+}
+
+.about-text p{
+    color:gray;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* FEATURES */
+.features{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+
+    margin-top:35px;
+}
+
+.feature{
+    background:#f3f4f6;
+    padding:18px;
+    border-radius:12px;
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    font-weight:bold;
+}
+
+.feature i{
+    color:#0071c2;
+    font-size:20px;
+}
+
+/* BUTTON */
+.discover-btn{
+    display:inline-block;
+
+    margin-top:40px;
+
+    background:#0071c2;
+    color:white;
+
+    padding:15px 30px;
+
+    border-radius:10px;
+    text-decoration:none;
+
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.discover-btn:hover{
+    background:#005999;
+    transform:translateY(-3px);
+}
+
+/* IMAGE */
+.about-image{
+    width:50%;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVE */
+@media(max-width:950px){
+
+    .about-hotel{
+        flex-direction:column;
+        padding:40px 20px;
+    }
+
+    .about-text,
+    .about-image{
+        width:100%;
+    }
+
+    .about-text h2{
+        font-size:38px;
+    }
+
+}
+
+/* LOCATION */
+.location{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+
+    padding:80px;
+    background:#f9fafb;
+}
+
+/* TEXT */
+.location-text{
+    width:50%;
+}
+
+.location-text span{
+    color:#0071c2;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.location-text h2{
+    font-size:48px;
+    margin:20px 0;
+    color:#0f172a;
+}
+
+.location-text p{
+    color:gray;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* INFO BOX */
+.location-info{
+    margin-top:35px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.info-box{
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+    background:white;
+    padding:18px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.info-box i{
+    width:55px;
+    height:55px;
+
+    background:#0071c2;
+    color:white;
+
+    border-radius:50%;
+
+    text-align:center;
+    line-height:55px;
+
+    font-size:20px;
+}
+
+/* IMAGE */
+.location-image{
+    width:50%;
+}
+
+.location-image img{
+    width:100%;
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVE */
+@media(max-width:950px){
+
+    .location{
+        flex-direction:column;
+        padding:40px 20px;
+    }
+
+    .location-text,
+    .location-image{
+        width:100%;
+    }
+
+    .location-text h2{
+        font-size:38px;
+    }
+
+}
+/* MAP */
+.map-section{
+    padding:80px;
+    background:white;
+    text-align:center;
+}
+
+.map-section h2{
+    font-size:45px;
+    margin-bottom:40px;
+    color:#0f172a;
+}
+
+.map-section iframe{
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+</style>
